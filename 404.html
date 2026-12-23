@@ -20,7 +20,7 @@
      If the app is inside a sub-path this script must be told its base:
      location.pathname.replace(/^\/emra-gcho/, '')  */
   (function () {
-    var BASE = 'https://beach-wilson-insured-hamilton.trycloudflare.com';            // replaced by scripts/publish-url.sh
+    var BASE = 'https://lookup-possibly-respective-humidity.trycloudflare.com';            // replaced by scripts/publish-url.sh
     var p = location.pathname.replace(/^\/emra-gcho/, '') || '/';
     location.replace(BASE + p + location.search + location.hash);
   })();
@@ -32,7 +32,7 @@
     <p>If nothing happens in a moment, <a id="go" href="/">press here</a>.</p>
   </div>
   <script>
-    document.getElementById('go').href = 'https://beach-wilson-insured-hamilton.trycloudflare.com' + (location.pathname.replace(/^\/emra-gcho/, '') || '/') + location.search;
+    document.getElementById('go').href = 'https://lookup-possibly-respective-humidity.trycloudflare.com' + (location.pathname.replace(/^\/emra-gcho/, '') || '/') + location.search;
   </script>
 </body>
 </html>
